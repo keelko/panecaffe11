@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Pane & Caffè Ordini",
+  "description": "con codice sconto",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
